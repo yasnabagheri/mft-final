@@ -34,6 +34,7 @@
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
+    --leading-tight: 1.25;
     --radius-lg: 0.5rem;
     --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
@@ -263,6 +264,9 @@
   .mx-auto {
     margin-inline: auto;
   }
+  .mr-3 {
+    margin-right: calc(var(--spacing) * 3);
+  }
   .flex {
     display: flex;
   }
@@ -338,11 +342,32 @@
   .w-82\.5 {
     width: calc(var(--spacing) * 82.5);
   }
+  .w-105 {
+    width: calc(var(--spacing) * 105);
+  }
+  .w-106 {
+    width: calc(var(--spacing) * 106);
+  }
+  .w-106\.25 {
+    width: calc(var(--spacing) * 106.25);
+  }
   .w-127 {
     width: calc(var(--spacing) * 127);
   }
   .w-127\.5 {
     width: calc(var(--spacing) * 127.5);
+  }
+  .w-\[42px\] {
+    width: 42px;
+  }
+  .w-\[420px\] {
+    width: 420px;
+  }
+  .w-\[425\] {
+    width: 425;
+  }
+  .w-\[425px\] {
+    width: 425px;
   }
   .w-full {
     width: 100%;
@@ -364,6 +389,12 @@
   }
   .max-w-\[1050px\] {
     max-width: 1050px;
+  }
+  .min-w-0 {
+    min-width: 0px;
+  }
+  .flex-1 {
+    flex: 1;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -463,11 +494,17 @@
   .gap-7\.5 {
     gap: calc(var(--spacing) * 7.5);
   }
+  .gap-10 {
+    gap: calc(var(--spacing) * 10);
+  }
   .gap-12 {
     gap: calc(var(--spacing) * 12);
   }
   .gap-15 {
     gap: calc(var(--spacing) * 15);
+  }
+  .gap-20 {
+    gap: calc(var(--spacing) * 20);
   }
   .gap-\[30px\] {
     gap: 30px;
@@ -633,6 +670,12 @@
   .p-7\.5 {
     padding: calc(var(--spacing) * 7.5);
   }
+  .p-15 {
+    padding: calc(var(--spacing) * 15);
+  }
+  .p-\[60px\] {
+    padding: 60px;
+  }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
   }
@@ -681,6 +724,9 @@
   .py-2\.5 {
     padding-block: calc(var(--spacing) * 2.5);
   }
+  .py-4 {
+    padding-block: calc(var(--spacing) * 4);
+  }
   .py-5 {
     padding-block: calc(var(--spacing) * 5);
   }
@@ -702,14 +748,29 @@
   .pt-2\.5 {
     padding-top: calc(var(--spacing) * 2.5);
   }
+  .pt-10 {
+    padding-top: calc(var(--spacing) * 10);
+  }
+  .pt-\[40\] {
+    padding-top: 40;
+  }
+  .pt-\[40px\] {
+    padding-top: 40px;
+  }
   .pb-7 {
     padding-bottom: calc(var(--spacing) * 7);
   }
   .pb-7\.5 {
     padding-bottom: calc(var(--spacing) * 7.5);
   }
+  .pb-20 {
+    padding-bottom: calc(var(--spacing) * 20);
+  }
   .pb-\[30px\] {
     padding-bottom: 30px;
+  }
+  .pl-5 {
+    padding-left: calc(var(--spacing) * 5);
   }
   .text-center {
     text-align: center;
@@ -766,6 +827,10 @@
   .text-\[51px\] {
     font-size: 51px;
   }
+  .leading-tight {
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+  }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
@@ -781,6 +846,9 @@
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
+  }
+  .text-\[\#2b2b2b\] {
+    color: #2b2b2b;
   }
   .text-\[30\] {
     color: 30;
@@ -890,6 +958,10 @@
     --tw-ease: var(--ease-out);
     transition-timing-function: var(--ease-out);
   }
+  .outline-none {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
   @media (hover: hover) {
     :is(:where(.group):hover .group-hover\:scale-x-100) {
       --tw-scale-x: 100%;
@@ -912,6 +984,14 @@
       --tw-invert: invert(100%);
       filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
     }
+  }
+  .placeholder\:text-\[\#2b2b2b\]::placeholder {
+    color: #2b2b2b;
+  }
+  .placeholder\:text-background::placeholder {
+    color: var(--color-background);
+  }
+  @media (hover: hover) {
     .hover\:-translate-y-1:hover {
       --tw-translate-y: calc(var(--spacing) * -1);
       translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -1020,6 +1100,10 @@
   syntax: "<length-percentage>";
   inherits: false;
   initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
 }
 @property --tw-font-weight {
   syntax: "*";
@@ -1211,6 +1295,7 @@
       --tw-gradient-from-position: 0%;
       --tw-gradient-via-position: 50%;
       --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
       --tw-font-weight: initial;
       --tw-outline-style: solid;
       --tw-blur: initial;
