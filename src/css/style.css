@@ -347,6 +347,9 @@
   .w-full {
     width: 100%;
   }
+  .max-w-0 {
+    max-width: 0px;
+  }
   .max-w-7xl {
     max-width: var(--container-7xl);
   }
@@ -355,6 +358,12 @@
   }
   .max-w-262\.5 {
     max-width: calc(var(--spacing) * 262.5);
+  }
+  .max-w-\[1050\] {
+    max-width: 1050;
+  }
+  .max-w-\[1050px\] {
+    max-width: 1050px;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -454,11 +463,17 @@
   .gap-7\.5 {
     gap: calc(var(--spacing) * 7.5);
   }
+  .gap-12 {
+    gap: calc(var(--spacing) * 12);
+  }
   .gap-15 {
     gap: calc(var(--spacing) * 15);
   }
   .gap-\[30px\] {
     gap: 30px;
+  }
+  .gap-\[48px\] {
+    gap: 48px;
   }
   .overflow-hidden {
     overflow: hidden;
@@ -474,6 +489,9 @@
   }
   .rounded-4xl {
     border-radius: var(--radius-4xl);
+  }
+  .rounded-\[20\] {
+    border-radius: 20;
   }
   .rounded-\[20px\] {
     border-radius: 20px;
@@ -645,6 +663,9 @@
   .px-28\.75 {
     padding-inline: calc(var(--spacing) * 28.75);
   }
+  .px-\[30px\] {
+    padding-inline: 30px;
+  }
   .px-\[50px\] {
     padding-inline: 50px;
   }
@@ -674,6 +695,21 @@
   }
   .py-\[22px\] {
     padding-block: 22px;
+  }
+  .pt-2 {
+    padding-top: calc(var(--spacing) * 2);
+  }
+  .pt-2\.5 {
+    padding-top: calc(var(--spacing) * 2.5);
+  }
+  .pb-7 {
+    padding-bottom: calc(var(--spacing) * 7);
+  }
+  .pb-7\.5 {
+    padding-bottom: calc(var(--spacing) * 7.5);
+  }
+  .pb-\[30px\] {
+    padding-bottom: 30px;
   }
   .text-center {
     text-align: center;
