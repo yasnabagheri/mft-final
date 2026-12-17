@@ -30,21 +30,21 @@
             <li class="gap-3 rounded-2xl px-5">
               <a
                 href="#"
-                class="text-base font-semibold transition hover:text-gray-300"
+                class="hover:text-primary text-base font-semibold transition-colors duration-300"
                 >Marketplace</a
               >
             </li>
             <li class="gap-3 rounded-2xl px-5">
               <a
                 href="#"
-                class="text-base font-semibold transition hover:text-gray-300"
+                class="hover:text-primary text-base font-semibold transition-colors duration-300"
                 >Rankings</a
               >
             </li>
             <li class="gap-3 rounded-2xl px-5">
               <a
                 href="#"
-                class="text-base font-semibold transition hover:text-gray-300"
+                class="hover:text-primary text-base font-semibold transition-colors duration-300"
                 >Connect a wallet</a
               >
             </li>
@@ -520,13 +520,18 @@
                 />
                 <button
                   type="button"
-                  class="bg-primary flex cursor-pointer items-center justify-center gap-3 rounded-[20px] px-12.5 py-5"
+                  class="bg-primary group relative isolate flex cursor-pointer items-center justify-center gap-3 overflow-hidden rounded-[20px] px-12.5 py-5"
                 >
+                  <span
+                    class="absolute inset-0 origin-right scale-x-0 bg-[#B477FF] transition-transform duration-500 ease-in-out group-hover:scale-x-100"
+                  ></span>
                   <img
                     src="public/assets/icons/categories/EnvelopeSimple.svg"
-                    alt="Submit"
+                    alt="Subscribe "
+                    class="relative z-10"
                   />
-                  <span class="font-main text-base font-semibold text-white"
+                  <span
+                    class="font-main relative z-10 text-base font-semibold text-white"
                     >Subscribe</span
                   >
                 </button>
@@ -537,7 +542,178 @@
       </section>
     </main>
 
+    <!-- footer -->
+    <footer class="bg-background-secondary py-10">
+      <!-- container -->
+      <div class="mx-auto flex max-w-262.5 flex-col gap-7.5">
+        <!-- main div -->
+        <div class="mx-auto flex w-full max-w-[988px] justify-between">
+          <!-- 1st column -->
+          <div class="flex flex-col gap-7.5">
+            <!-- title -->
+            <div class="flex items-center gap-2.5">
+              <img
+                src="public/assets/icons/categories/Storefront.svg"
+                alt="icon"
+                class="w-8"
+              />
 
-    
+              <h3 class="font-space text-xl font-bold text-white opacity-95">
+                NFT Marketplace
+              </h3>
+            </div>
+            <!-- links -->
+            <ul class="text-text-tertiary flex w-59.5 flex-col gap-5">
+              <li class="font-main text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >NFT marketplace UI created with Anima for Figma.</a
+                >
+              </li>
+              <li class="flex flex-col gap-3.75">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Join our community</a
+                >
+                <!-- icons -->
+                <div class="flex gap-2.5">
+                  <a
+                    href="https://discord.com/invite/eQxkYTNxSp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="public/assets/icons/categories/DiscordLogo.svg"
+                      alt="discord"
+                      class="transition-all duration-500 ease-in-out hover:rotate-y-360"
+                    />
+                  </a>
+                  <a
+                    href="https://www.youtube.com/channel/UCXqr0Ca-b73rU9zcpSBJ5cw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="public/assets/icons/categories/YoutubeLogo.svg"
+                      alt="YouTube"
+                      class="transition-all duration-500 ease-in-out hover:rotate-y-360"
+                    />
+                  </a>
+                  <a
+                    href="https://twitter.com/animaapp?lang=en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="public/assets/icons/categories/TwitterLogo.svg"
+                      alt="Twitter"
+                      class="transition-all duration-500 ease-in-out hover:rotate-y-360"
+                    />
+                  </a>
+                  <a
+                    href="https://www.instagram.com/animaapp/?hl=en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="public/assets/icons/categories/InstagramLogo.svg"
+                      alt="Instagram"
+                      class="transition-all duration-500 ease-in-out hover:rotate-y-360"
+                    />
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 2nd column -->
+          <div class="flex flex-col gap-6.25">
+            <!-- title -->
+            <h5 class="font-space text-[22px] font-bold text-white">Explore</h5>
+            <!-- links -->
+            <ul class="flex flex-col gap-5">
+              <li class="font-main text-text-tertiary text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Marketplace</a
+                >
+              </li>
+              <li class="font-main text-text-tertiary text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Rankings</a
+                >
+              </li>
+              <li class="font-main text-text-tertiary text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Connect a wallet</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- 3rd column -->
+          <div class="flex flex-col gap-6.25">
+            <!-- title -->
+            <h5 class="font-space text-[22px] font-bold text-white">
+              Join our weekly Digest
+            </h5>
+            <!-- links -->
+            <ul class="flex w-105 flex-col gap-5">
+              <li class="font-main text-text-tertiary text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Get exclusive promotions & updates straight to your inbox.</a
+                >
+              </li>
+              <li>
+                <form
+                  class="flex items-center gap-3 overflow-hidden rounded-[20px] bg-white"
+                >
+                  <input
+                    type="email"
+                    placeholder="Enter your email here"
+                    class="font-main placeholder:text-background rounded-[20px] bg-white py-4 pl-5 text-base font-normal outline-none"
+                  />
+                  <button
+                    type="button"
+                    class="bg-primary group relative isolate flex cursor-pointer items-center justify-center gap-3 overflow-hidden rounded-[20px] px-12.5 py-5"
+                  >
+                    <span
+                      class="absolute inset-0 origin-right scale-x-0 bg-[#B477FF] transition-transform duration-500 ease-in-out group-hover:scale-x-100"
+                    ></span>
+                    <img
+                      src="public/assets/icons/categories/EnvelopeSimple.svg"
+                      alt="Subscribe "
+                      class="relative z-10"
+                    />
+                    <span
+                      class="font-main relative z-10 text-base font-semibold text-white"
+                      >Subscribe</span
+                    >
+                  </button>
+                </form>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- copyRight -->
+        <div
+          class="border-text-secondary flex h-8.25 flex-col justify-end gap-5 border-t"
+        >
+          <p class="text-text-tertiary font-main text-[12px] font-normal">
+            &copy; NFT Market. Use this template freely.
+          </p>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
