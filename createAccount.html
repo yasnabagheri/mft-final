@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en" class="selection:bg-primary selection:text-white">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="src/css/style.css" />
+    <script type="module" src="/src/js/modules/formValidation.js"></script>
+    <title>Create Account</title>
+  </head>
+  <body class="bg-background">
+    <header
+      class="flex items-center justify-between px-7.5 py-3.75 md:px-12.5 lg:py-5"
+    >
+      <div class="flex items-center gap-2.5">
+        <img
+          src="public/assets/icons/categories/Storefront.svg"
+          alt="icon"
+          class="w-8"
+        />
+
+        <h3 class="font-space text-xl font-bold text-white opacity-95">
+          NFT Marketplace
+        </h3>
+      </div>
+
+      <nav class="hidden items-center gap-2.5 py-1.5 text-white lg:flex">
+        <ul class="flex items-center gap-6">
+          <li class="gap-3 rounded-2xl px-5">
+            <a
+              href="#"
+              class="hover:text-primary text-base font-semibold transition-colors duration-300"
+              >Marketplace</a
+            >
+          </li>
+          <li class="gap-3 rounded-2xl px-5">
+            <a
+              href="#"
+              class="hover:text-primary text-base font-semibold transition-colors duration-300"
+              >Rankings</a
+            >
+          </li>
+          <li class="gap-3 rounded-2xl px-5">
+            <a
+              href="#"
+              class="hover:text-primary text-base font-semibold transition-colors duration-300"
+              >Connect a wallet</a
+            >
+          </li>
+          <li class="gap-3 rounded-2xl px-5">
+            <a
+              href="createAccount.html"
+              class="bg-primary font-main flex items-center gap-3 rounded-[20px] px-8 py-5 font-medium transition-all duration-300 ease-in-out hover:-translate-y-1 hover:bg-[#B477FF] hover:shadow-[0_0_20px_#A259FF66] active:translate-y-0"
+            >
+              <img src="public/assets/icons/categories/User.svg" alt="user" />
+              Sign UP
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <button
+        type="button"
+        aria-label="Open menu"
+        class="flex h-6 w-6 items-center justify-center lg:hidden"
+      >
+        <img src="public/assets/icons/categories/hamburger.svg" alt="" />
+      </button>
+    </header>
+
+    <section
+      class="mx-auto flex max-w-93.75 flex-col items-start md:mx-0 md:max-w-172.5 md:flex-row md:items-start md:gap-10 lg:max-w-7xl lg:gap-15"
+    >
+      <img
+        src="public/assets/images/categories/Image Placeholder2.png"
+        alt=""
+        class="md:w-99.25 lg:w-152.5"
+      />
+      <article
+        class="mx-auto flex max-w-78.75 flex-col gap-7.5 py-7.5 pb-10 md:max-w-99.25 md:py-0 lg:max-w-152.5"
+      >
+        <div class="flex w-full flex-col gap-5 text-white md:w-81.25 lg:w-115">
+          <h2 class="font-main text-[38px] font-semibold lg:text-[51px]">
+            Create Account
+          </h2>
+          <p class="font-main text-base font-normal lg:text-[22px]">
+            Welcome! enter your details and start creating, collecting and
+            selling NFTs.
+          </p>
+        </div>
+
+        <form
+          id="signup-form"
+          class="font-main flex flex-col gap-7.5 md:w-81.25 lg:w-82.5"
+        >
+          <div class="flex flex-col gap-2.5">
+            <div class="relative">
+              <img
+                src="public/assets/icons/categories/User2.svg"
+                alt=""
+                class="absolute top-1/2 left-6 w-5 -translate-y-1/2"
+              />
+              <input
+                type="text"
+                id="username"
+                placeholder="Username"
+                class="font-main border-text-secondary text-background placeholder:text-background h-13.5 w-full rounded-full border bg-white py-0 pr-5 pl-15 text-base font-normal outline-none"
+              />
+            </div>
+            <p id="username-feedback" class="hidden text-sm text-red-500"></p>
+
+            <div class="relative">
+              <img
+                src="public/assets/icons/categories/EnvelopeSimple2.svg"
+                alt=""
+                class="absolute top-1/2 left-6 w-5 -translate-y-1/2"
+              />
+              <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                class="font-main border-text-secondary text-background placeholder:text-background h-13.5 w-full rounded-full border bg-white py-0 pr-5 pl-15 text-base font-normal outline-none"
+              />
+            </div>
+            <p id="email-feedback" class="hidden text-sm text-red-500"></p>
+            <div class="relative">
+              <img
+                src="public/assets/icons/categories/LockKey.svg"
+                alt=""
+                class="absolute top-1/2 left-6 w-5 -translate-y-1/2"
+              />
+              <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                class="font-main border-text-secondary text-background placeholder:text-background h-13.5 w-full rounded-full border bg-white py-0 pr-5 pl-15 text-base font-normal outline-none"
+              />
+            </div>
+            <p id="password-feedback" class="hidden text-sm text-red-500"></p>
+            <div class="relative">
+              <img
+                src="public/assets/icons/categories/LockKey.svg"
+                alt=""
+                class="absolute top-1/2 left-6 w-5 -translate-y-1/2"
+              />
+              <input
+                type="password"
+                id="confirm-password"
+                placeholder="Confirm Password"
+                class="font-main border-text-secondary text-background placeholder:text-background h-13.5 w-full rounded-full border bg-white py-0 pr-5 pl-15 text-base font-normal outline-none"
+              />
+            </div>
+            <p
+              id="confirm-password-feedback"
+              class="hidden text-sm text-red-500"
+            ></p>
+          </div>
+
+          <button
+            type="submit"
+            class="bg-primary flex h-11.5 cursor-pointer items-center justify-center gap-4 rounded-[20px] px-12.5 text-base font-semibold text-white"
+          >
+            Create account
+          </button>
+        </form>
+      </article>
+    </section>
+    <!-- footer -->
+    <footer class="bg-background-secondary py-10">
+      <!-- container -->
+      <div
+        class="mx-auto flex w-full max-w-78.75 flex-col gap-7.5 px-0 md:max-w-172.5 lg:max-w-262.5"
+      >
+        <!-- main div -->
+        <div
+          class="flex w-full max-w-78.75 flex-col justify-between gap-7.5 md:max-w-172.5 lg:max-w-247 lg:flex-row"
+        >
+          <!-- 1st column -->
+          <div class="flex flex-col gap-7.5">
+            <!-- title -->
+            <div class="flex items-center gap-2.5">
+              <img
+                src="public/assets/icons/categories/Storefront.svg"
+                alt="icon"
+                class="w-8"
+              />
+
+              <h3 class="font-space text-xl font-bold text-white opacity-95">
+                NFT Marketplace
+              </h3>
+            </div>
+            <!-- links -->
+            <ul class="text-text-tertiary flex w-59.5 flex-col gap-5">
+              <li class="font-main text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >NFT marketplace UI created with Anima for Figma.</a
+                >
+              </li>
+              <li class="flex flex-col gap-3.75">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Join our community</a
+                >
+                <!-- icons -->
+                <div class="flex gap-2.5">
+                  <a
+                    href="https://discord.com/invite/eQxkYTNxSp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="public/assets/icons/categories/DiscordLogo.svg"
+                      alt="discord"
+                      class="transition-all duration-500 ease-in-out hover:rotate-y-360"
+                    />
+                  </a>
+                  <a
+                    href="https://www.youtube.com/channel/UCXqr0Ca-b73rU9zcpSBJ5cw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="public/assets/icons/categories/YoutubeLogo.svg"
+                      alt="YouTube"
+                      class="transition-all duration-500 ease-in-out hover:rotate-y-360"
+                    />
+                  </a>
+                  <a
+                    href="https://twitter.com/animaapp?lang=en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="public/assets/icons/categories/TwitterLogo.svg"
+                      alt="Twitter"
+                      class="transition-all duration-500 ease-in-out hover:rotate-y-360"
+                    />
+                  </a>
+                  <a
+                    href="https://www.instagram.com/animaapp/?hl=en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="public/assets/icons/categories/InstagramLogo.svg"
+                      alt="Instagram"
+                      class="transition-all duration-500 ease-in-out hover:rotate-y-360"
+                    />
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 2nd column -->
+          <div class="flex flex-col gap-6.25">
+            <!-- title -->
+            <h5 class="font-space text-[22px] font-bold text-white">Explore</h5>
+            <!-- links -->
+            <ul class="flex flex-col gap-5">
+              <li class="font-main text-text-tertiary text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Marketplace</a
+                >
+              </li>
+              <li class="font-main text-text-tertiary text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Rankings</a
+                >
+              </li>
+              <li class="font-main text-text-tertiary text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Connect a wallet</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- 3rd column -->
+          <div class="flex flex-col gap-6.25">
+            <!-- title -->
+            <h5 class="font-space text-[22px] font-bold text-white">
+              Join our weekly Digest
+            </h5>
+            <!-- links -->
+            <ul class="flex w-full flex-col gap-5 lg:w-105">
+              <li class="font-main text-text-tertiary text-base font-normal">
+                <a
+                  href="#"
+                  class="hover:text-primary transition-colors duration-300"
+                  >Get exclusive promotions & updates straight to your inbox.</a
+                >
+              </li>
+              <li>
+                <form
+                  class="flex flex-col gap-4 md:w-105 md:flex-row md:rounded-[20px] md:bg-white lg:overflow-hidden"
+                >
+                  <input
+                    type="email"
+                    placeholder="Enter your email here"
+                    class="font-main placeholder:text-background h-11.5 w-full min-w-0 rounded-[20px] bg-white py-0 pl-5 text-base font-normal outline-none md:h-auto md:py-4"
+                  />
+
+                  <button
+                    type="button"
+                    class="bg-primary group relative isolate flex h-11.5 w-full shrink-0 cursor-pointer items-center justify-center gap-3 overflow-hidden rounded-[20px] px-12.5 py-0 sm:w-auto md:h-auto md:py-5"
+                  >
+                    <span
+                      class="absolute inset-0 origin-right scale-x-0 bg-[#B477FF] transition-transform duration-500 ease-in-out group-hover:scale-x-100"
+                    ></span>
+
+                    <img
+                      src="public/assets/icons/categories/EnvelopeSimple.svg"
+                      alt="Subscribe"
+                      class="relative z-10"
+                    />
+
+                    <span
+                      class="font-main relative z-10 text-base font-semibold text-white"
+                      >Subscribe</span
+                    >
+                  </button>
+                </form>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- copyRight -->
+        <div
+          class="border-text-secondary flex h-8.25 flex-col justify-end gap-5 border-t"
+        >
+          <p class="text-text-tertiary font-main text-[12px] font-normal">
+            &copy; NFT Market. Use this template freely.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
