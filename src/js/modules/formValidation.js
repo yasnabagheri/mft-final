@@ -1,4 +1,5 @@
 import $ from "jquery";
+import { addUser } from "./usersApi.js";
 
 function isValidUsername(username) {
   return username.trim().length >= 3;
@@ -82,6 +83,8 @@ function validateForm(event, data) {
 
   if (!isValid) event.preventDefault();
 
+  return isValid;
+
   console.log(data);
   event.preventDefault();
 }
@@ -119,6 +122,8 @@ function enableValidationFeedback(formElement) {
 enableValidationFeedback($("#signup-form"));
 
 $("#signup-form").on("submit", function (event) {
+  event.preventDefault();
+
   const username = $("#username").val();
   const email = $("#email").val();
   const password = $("#password").val();
@@ -131,5 +136,15 @@ $("#signup-form").on("submit", function (event) {
     confirmPassword,
   };
 
-  validateForm(event, data);
+  const isValid = validateForm(event, data);
+
+  if (isValid) {
+    const userData = {
+      username,
+      email,
+      password,
+    };
+
+    addUser(userData);
+  }
 });

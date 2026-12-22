@@ -1,10 +1,17 @@
 {
   "users": [
     {
-      "id": 1,
+      "id": "1",
       "username": "dexter_morgan",
       "email": "dexter.morgan@gmail.com",
       "password": "Dexter156"
+    },
+    {
+      "username": "Yasna Bagheri",
+      "email": "Yasna.bghrnjd@gmail.com",
+      "password": "hz232323",
+      "id": "WXJ13OCr_S8"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
