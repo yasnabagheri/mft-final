@@ -338,6 +338,9 @@
   .h-13\.5 {
     height: calc(var(--spacing) * 13.5);
   }
+  .h-15 {
+    height: calc(var(--spacing) * 15);
+  }
   .h-35 {
     height: calc(var(--spacing) * 35);
   }
@@ -583,6 +586,9 @@
   .overflow-hidden {
     overflow: hidden;
   }
+  .rounded {
+    border-radius: 0.25rem;
+  }
   .rounded-2xl {
     border-radius: var(--radius-2xl);
   }
@@ -603,6 +609,10 @@
   }
   .rounded-xl {
     border-radius: var(--radius-xl);
+  }
+  .rounded-t-\[20px\] {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
   }
   .rounded-br-2xl {
     border-bottom-right-radius: var(--radius-2xl);
