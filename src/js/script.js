@@ -3,6 +3,7 @@ import stickyHeader from "./modules/stickyHeader.js";
 import mobileNavigation from "./modules/mobileNavigation.js";
 import backToTop from "./modules/backToTop.js";
 import countdownTimer from "./modules/countdownTimer.js";
+import { updatePlaceholders } from "./modules/responsivePlaceholder.js";
 
 const getCreatorById = function (creators, id) {
   return creators.find((creator) => creator.id === id);
@@ -250,3 +251,6 @@ stickyHeader();
 mobileNavigation();
 backToTop();
 countdownTimer();
+updatePlaceholders();
+
+window.addEventListener("resize", updatePlaceholders);
