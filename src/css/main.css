@@ -23,10 +23,9 @@
     @apply scale-110;
     filter: drop-shadow(0 0 5px #a259ff);
   }
-
   input,
   textarea {
-    @apply focus:border-primary focus:ring-primary/30 focus:ring-2;
+    @apply focus:border-transparent focus:ring-0 focus:outline-none;
   }
 }
 
