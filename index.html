@@ -12,7 +12,7 @@
   </head>
   <body class="bg-background">
     <header
-      class="flex items-center justify-between px-7.5 py-3.75 md:px-12.5 lg:py-5"
+      class="relative flex items-center justify-between px-7.5 py-3.75 md:px-12.5 lg:py-5"
     >
       <div class="flex items-center gap-2.5">
         <img
@@ -27,9 +27,9 @@
       </div>
 
       <nav
-        class="navbar navbar bg-background absolute top-full left-0 z-50 hidden w-full flex-col items-center gap-2.5 py-1.5 text-white lg:static lg:flex lg:w-auto lg:flex-row lg:gap-2.5 lg:bg-transparent lg:py-1.5"
+        class="navbar bg-background-secondary absolute top-full left-0 z-50 hidden w-full flex-col items-center gap-6 rounded-b-2xl border-t border-white/10 px-7.5 py-8 text-white shadow-[0_12px_30px_#00000066] lg:static lg:flex lg:w-auto lg:flex-row lg:gap-2.5 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none"
       >
-        <ul class="flex items-center gap-6">
+        <ul class="flex flex-col items-center gap-6 lg:flex-row">
           <li class="gap-3 rounded-2xl px-5">
             <a
               href="#marketplace"
@@ -548,7 +548,11 @@
 
               <!-- Seconds -->
               <div class="flex flex-col items-start gap-1.25">
-                <time id="seconds" datetime="PT15M" class="font-space text-[38px] font-bold">
+                <time
+                  id="seconds"
+                  datetime="PT15M"
+                  class="font-space text-[38px] font-bold"
+                >
                   00
                 </time>
                 <span class="font-space text-xs font-normal">Seconds</span>
