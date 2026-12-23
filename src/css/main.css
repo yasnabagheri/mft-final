@@ -41,6 +41,17 @@
   --font-space: "Space Mono", monospace;
 }
 
+.header-sticky {
+  @apply sticky top-0 z-50 w-full;
+  background-color: rgb(43 43 43 / 85%);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 10%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 ::-webkit-scrollbar {
   width: 14px;
 }

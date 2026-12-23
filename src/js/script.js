@@ -1,4 +1,8 @@
 import axios from "axios";
+import stickyHeader from "./modules/stickyHeader.js";
+import mobileNavigation from "./modules/mobileNavigation.js";
+import backToTop from "./modules/backToTop.js";
+import countdownTimer from "./modules/countdownTimer.js";
 
 const getCreatorById = function (creators, id) {
   return creators.find((creator) => creator.id === id);
@@ -241,3 +245,8 @@ const fetchData = async function () {
   }
 };
 fetchData();
+
+stickyHeader();
+mobileNavigation();
+backToTop();
+countdownTimer();

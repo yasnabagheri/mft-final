@@ -26,18 +26,20 @@
         </h3>
       </div>
 
-      <nav class="hidden items-center gap-2.5 py-1.5 text-white lg:flex">
+      <nav
+        class="navbar navbar bg-background absolute top-full left-0 z-50 hidden w-full flex-col items-center gap-2.5 py-1.5 text-white lg:static lg:flex lg:w-auto lg:flex-row lg:gap-2.5 lg:bg-transparent lg:py-1.5"
+      >
         <ul class="flex items-center gap-6">
           <li class="gap-3 rounded-2xl px-5">
             <a
-              href="#"
+              href="#marketplace"
               class="hover:text-primary text-base font-semibold transition-colors duration-300"
               >Marketplace</a
             >
           </li>
           <li class="gap-3 rounded-2xl px-5">
             <a
-              href="#"
+              href="#rankings"
               class="hover:text-primary text-base font-semibold transition-colors duration-300"
               >Rankings</a
             >
@@ -63,7 +65,7 @@
       <button
         type="button"
         aria-label="Open menu"
-        class="flex h-6 w-6 items-center justify-center lg:hidden"
+        class="actions__button--mobile-nav flex h-6 w-6 items-center justify-center lg:hidden"
       >
         <img src="public/assets/icons/categories/hamburger.svg" alt="" />
       </button>
@@ -71,7 +73,7 @@
 
     <main>
       <!-- 1st section -->
-      <section class="min-h-[calc(100dvh-116px)] py-10 lg:py-4">
+      <section class="hero min-h-[calc(100dvh-116px)] py-10 lg:py-4">
         <div
           class="mx-auto flex w-full max-w-78.75 flex-col md:max-w-172.5 md:px-0 lg:max-w-262.5"
         >
@@ -250,7 +252,7 @@
       </section>
 
       <!-- 3rd section -->
-      <section class="py-10 lg:py-20">
+      <section id="rankings" class="py-10 lg:py-20">
         <!-- main content -->
         <div
           class="mx-auto flex max-w-78.75 flex-col gap-10 px-0 md:max-w-172.5 lg:mx-auto lg:max-w-262.5 lg:gap-15"
@@ -374,7 +376,7 @@
       </section>
 
       <!-- 5th section -->
-      <section class="py-10 lg:py-20">
+      <section id="marketplace" class="py-10 lg:py-20">
         <div
           class="mx-auto flex w-full max-w-78.75 flex-col gap-10 px-0 md:max-w-172.5 lg:max-w-262.5 lg:gap-15"
         >
@@ -518,8 +520,12 @@
             <div class="flex items-start justify-between gap-5">
               <!-- Hours -->
               <div class="flex flex-col items-start gap-1.25">
-                <time datetime="PT15M" class="font-space text-[38px] font-bold">
-                  59
+                <time
+                  id="hours"
+                  datetime="PT15M"
+                  class="font-space text-[38px] font-bold"
+                >
+                  00
                 </time>
                 <span class="font-space text-xs font-normal">Hours</span>
               </div>
@@ -528,8 +534,12 @@
 
               <!-- Minutes -->
               <div class="flex flex-col items-start gap-1.25">
-                <time datetime="PT15M" class="font-space text-[38px] font-bold">
-                  59
+                <time
+                  id="minutes"
+                  datetime="PT15M"
+                  class="font-space text-[38px] font-bold"
+                >
+                  15
                 </time>
                 <span class="font-space text-xs font-normal">Minutes</span>
               </div>
@@ -538,8 +548,8 @@
 
               <!-- Seconds -->
               <div class="flex flex-col items-start gap-1.25">
-                <time datetime="PT15M" class="font-space text-[38px] font-bold">
-                  59
+                <time id="seconds" datetime="PT15M" class="font-space text-[38px] font-bold">
+                  00
                 </time>
                 <span class="font-space text-xs font-normal">Seconds</span>
               </div>
@@ -875,5 +885,18 @@
         </div>
       </div>
     </footer>
+
+    <!-- back to top -->
+    <button
+      type="button"
+      class="scrollToTop bg-primary fixed right-6 bottom-6 z-50 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full text-white shadow-[0_0_15px_#A259FF80] transition-all duration-300 hover:bg-[#B477FF] hover:shadow-[0_0_25px_#A259FF]"
+      aria-label="Back to top"
+    >
+      <img
+        src="public/assets/icons/categories/arrow-up.svg"
+        alt=""
+        class="h-6 w-6"
+      />
+    </button>
   </body>
 </html>
