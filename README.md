@@ -2,7 +2,6 @@
 
 A responsive NFT Marketplace website built as a front-end course final project. The project is inspired by the NFT Marketplace design from Figma and allows users to explore digital artwork, discover creators, and create an account.
 
-![NFT Marketplace Hero](./public/assets/images/Hero.png)
 ## ✨ Features
 
 - **Responsive Design:** Adapted for desktop, tablet, and mobile screens.
