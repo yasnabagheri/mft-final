@@ -23,6 +23,7 @@
     @apply scale-110;
     filter: drop-shadow(0 0 5px #a259ff);
   }
+
   input,
   textarea {
     @apply focus:border-transparent focus:ring-0 focus:outline-none;
